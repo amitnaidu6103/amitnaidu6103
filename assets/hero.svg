@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="370" viewBox="0 0 1200 370">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#05080D"/><stop offset=".62" stop-color="#0B1722"/><stop offset="1" stop-color="#123D55"/></linearGradient>
+ <linearGradient id="blue"><stop stop-color="#55B9E8"/><stop offset="1" stop-color="#247AA8"/></linearGradient>
+ <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#65BFE8" stroke-opacity=".10"/></pattern>
+ <filter id="glow"><feGaussianBlur stdDeviation="12"/></filter>
+</defs>
+<rect width="1200" height="370" rx="28" fill="url(#bg)"/><rect width="1200" height="370" rx="28" fill="url(#grid)"/>
+<circle cx="980" cy="145" r="130" fill="#268CB9" opacity=".18" filter="url(#glow)"/>
+<circle cx="980" cy="145" r="94" fill="none" stroke="#65BFE8" stroke-opacity=".48" stroke-width="2"/>
+<circle cx="980" cy="145" r="70" fill="none" stroke="#65BFE8" stroke-opacity=".3" stroke-dasharray="5 10"/>
+<g stroke="#55B9E8" stroke-width="2" fill="none" opacity=".8"><path d="M790 250 L870 210 L950 250 L1030 210 L1110 250"/><path d="M870 210 L870 160 M950 250 L950 295 M1030 210 L1030 160"/></g>
+<g fill="#F5C84C"><circle cx="790" cy="250" r="6"/><circle cx="870" cy="210" r="6"/><circle cx="950" cy="250" r="6"/><circle cx="1030" cy="210" r="6"/><circle cx="1110" cy="250" r="6"/></g>
+<g font-family="Segoe UI,Arial,sans-serif"><text x="76" y="88" font-size="17" letter-spacing="6" fill="#75C8EA">CLOUD  /  DEVOPS  /  AUTOMATION</text><text x="72" y="163" font-size="54" font-weight="700" fill="#F4F8FB">Amitkumar Naidu</text><text x="76" y="207" font-size="25" fill="#75C8EA">Cloud &amp; DevOps Engineer</text><path d="M76 229 H440" stroke="url(#blue)" stroke-width="3"/><text x="76" y="272" font-size="16" letter-spacing="3" fill="#F5C84C">BUILD  •  AUTOMATE  •  DEPLOY  •  IMPROVE</text></g>
+<rect x="1" y="1" width="1198" height="368" rx="27" fill="none" stroke="#55B9E8" stroke-opacity=".5"/>
+</svg>
