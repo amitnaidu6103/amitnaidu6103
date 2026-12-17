@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="220" viewBox="0 0 720 220">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#030609"/><stop offset=".62" stop-color="#091722"/><stop offset="1" stop-color="#10445B"/></linearGradient><linearGradient id="edge"><stop stop-color="#247AA8"/><stop offset="1" stop-color="#55B9E8"/></linearGradient></defs>
+<rect x="2" y="2" width="716" height="216" rx="19" fill="url(#bg)" stroke="#329BC6" stroke-width="2.5"/>
+<circle cx="630" cy="42" r="76" fill="none" stroke="#55B9E8" stroke-opacity=".17" stroke-width="2"/><circle cx="630" cy="42" r="52" fill="none" stroke="#55B9E8" stroke-opacity=".25" stroke-width="2"/>
+<path d="M0 190 Q170 148 350 188 T720 166" fill="none" stroke="#55B9E8" stroke-opacity=".17" stroke-width="2"/>
+<rect x="30" y="24" width="43" height="24" rx="7" fill="#123B52" stroke="#55B9E8"/><text x="51.5" y="41" text-anchor="middle" fill="#F5C84C" font-family="Arial" font-size="12" font-weight="700">01</text>
+<text x="32" y="91" fill="#F5F8FA" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700">AWS ECS FARGATE CI/CD</text>
+<text x="32" y="121" fill="#75C8EA" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="600">GitHub Actions • Docker • ECR • Terraform</text>
+<text x="32" y="157" fill="#B8C9D4" font-family="Arial,Helvetica,sans-serif" font-size="13">Container CI/CD with GitHub OIDC, Terraform and ECS Fargate. The</text><text x="32" y="178" fill="#B8C9D4" font-family="Arial,Helvetica,sans-serif" font-size="13">repository documents validation and deployment status.</text>
+<rect x="613" y="153" width="72" height="35" rx="10" fill="#123B52" stroke="#55B9E8" stroke-width="1.5"/><text x="649" y="176" text-anchor="middle" fill="#F5C84C" font-family="Arial" font-size="14" font-weight="700">ECS</text>
+<circle cx="681" cy="25" r="5" fill="#F5C84C"/>
+</svg>
