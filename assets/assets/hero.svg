@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="370" viewBox="0 0 1200 370">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#030405"/><stop offset=".72" stop-color="#080B10"/><stop offset="1" stop-color="#10131A"/></linearGradient>
+ <linearGradient id="blue" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#123A70"/><stop offset="1" stop-color="#2876B8"/></linearGradient>
+ <linearGradient id="coral" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#E66C63"/><stop offset="1" stop-color="#F28A78"/></linearGradient>
+ <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M34 0H0V34" fill="none" stroke="#3977B7" stroke-opacity=".10"/></pattern>
+ <filter id="glow"><feGaussianBlur stdDeviation="13"/></filter>
+</defs>
+<rect width="1200" height="370" rx="26" fill="url(#bg)"/><rect width="1200" height="370" rx="26" fill="url(#grid)"/>
+<circle cx="960" cy="155" r="145" fill="#153E70" opacity=".28" filter="url(#glow)"/>
+<circle cx="960" cy="155" r="112" fill="none" stroke="#347FC0" stroke-width="2.4" stroke-opacity=".9"/>
+<circle cx="960" cy="155" r="88" fill="none" stroke="#E9786C" stroke-width="1.8" stroke-opacity=".7" stroke-dasharray="5 10"/>
+<circle cx="960" cy="155" r="62" fill="#0B0D12" fill-opacity=".78" stroke="#347FC0" stroke-opacity=".35"/>
+<g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.8">
+ <path d="M865 224 L905 196 L960 226 L1016 196 L1055 224" stroke="#347FC0"/>
+ <path d="M905 196 L905 119 L960 88 L1016 119 L1016 196" stroke="#E9786C"/>
+ <path d="M960 226 L960 270" stroke="#347FC0"/>
+ <path d="M865 224 L842 247 M1055 224 L1078 247" stroke="#E9786C"/>
+</g>
+<g fill="#F2C94C" stroke="#090B10" stroke-width="3"><circle cx="865" cy="224" r="7"/><circle cx="905" cy="196" r="7"/><circle cx="960" cy="226" r="7"/><circle cx="1016" cy="196" r="7"/><circle cx="1055" cy="224" r="7"/><circle cx="960" cy="88" r="6"/></g>
+<g font-family="Segoe UI,Arial,sans-serif">
+ <text x="76" y="88" font-size="17" letter-spacing="6" fill="#6FA9E8">CLOUD  /  DEVOPS  /  AUTOMATION</text>
+ <text x="72" y="163" font-size="54" font-weight="700" fill="#F5F6F8">Amitkumar Naidu</text>
+ <text x="76" y="207" font-size="25" fill="#E9786C">Cloud &amp; DevOps Engineer</text>
+ <path d="M76 229 H440" stroke="url(#blue)" stroke-width="4"/><path d="M76 235 H245" stroke="url(#coral)" stroke-width="2"/>
+ <text x="76" y="272" font-size="16" letter-spacing="3" fill="#F2C94C">BUILD  •  AUTOMATE  •  DEPLOY  •  IMPROVE</text>
+</g>
+<rect x="1" y="1" width="1198" height="368" rx="25" fill="none" stroke="#285D91" stroke-opacity=".75"/>
+</svg>
