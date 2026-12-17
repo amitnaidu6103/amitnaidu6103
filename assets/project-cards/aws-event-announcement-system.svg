@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 <svg xmlns="http://www.w3.org/2000/svg" width="720" height="220" viewBox="0 0 720 220">
 <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#030609"/><stop offset=".62" stop-color="#091722"/><stop offset="1" stop-color="#10445B"/></linearGradient><linearGradient id="edge"><stop stop-color="#247AA8"/><stop offset="1" stop-color="#55B9E8"/></linearGradient></defs>
 <rect x="2" y="2" width="716" height="216" rx="19" fill="url(#bg)" stroke="#329BC6" stroke-width="2.5"/>
@@ -9,4 +10,17 @@
 <text x="32" y="157" fill="#B8C9D4" font-family="Arial,Helvetica,sans-serif" font-size="13">Serverless event announcement workflow built around managed AWS</text><text x="32" y="178" fill="#B8C9D4" font-family="Arial,Helvetica,sans-serif" font-size="13">services.</text>
 <rect x="613" y="153" width="72" height="35" rx="10" fill="#123B52" stroke="#55B9E8" stroke-width="1.5"/><text x="649" y="176" text-anchor="middle" fill="#F5C84C" font-family="Arial" font-size="14" font-weight="700">API</text>
 <circle cx="681" cy="25" r="5" fill="#F5C84C"/>
+=======
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="190" viewBox="0 0 700 190">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#05080D"/><stop offset=".66" stop-color="#0B1722"/><stop offset="1" stop-color="#123D55"/></linearGradient><linearGradient id="edge"><stop stop-color="#247AA8"/><stop offset="1" stop-color="#55B9E8"/></linearGradient></defs>
+<rect x="2" y="2" width="696" height="186" rx="18" fill="url(#bg)" stroke="#318DB8" stroke-width="2"/>
+<circle cx="615" cy="38" r="68" fill="none" stroke="#55B9E8" stroke-opacity=".16" stroke-width="2"/><circle cx="615" cy="38" r="45" fill="none" stroke="#55B9E8" stroke-opacity=".22" stroke-width="2"/>
+<path d="M0 165 Q180 130 350 166 T700 150" fill="none" stroke="#55B9E8" stroke-opacity=".14" stroke-width="2"/>
+<rect x="28" y="22" width="40" height="22" rx="6" fill="#123B52" stroke="#55B9E8"/><text x="48" y="37" text-anchor="middle" fill="#F5C84C" font-family="Arial" font-size="11" font-weight="700">03</text>
+<text x="30" y="80" fill="#F4F8FB" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700">EVENT ANNOUNCEMENT SYSTEM</text>
+<text x="30" y="106" fill="#75C8EA" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="600">Lambda • API Gateway • S3 • SNS • SAM</text>
+<text x="30" y="145" fill="#B8C7D1" font-family="Arial,Helvetica,sans-serif" font-size="12.5">Serverless event registration and subscriber announcements</text><text x="30" y="165" fill="#B8C7D1" font-family="Arial,Helvetica,sans-serif" font-size="12.5">using managed AWS services.</text>
+<rect x="600" y="132" width="66" height="32" rx="9" fill="#123B52" stroke="#55B9E8"/><text x="633" y="153" text-anchor="middle" fill="#F5C84C" font-family="Arial" font-size="13" font-weight="700">API</text>
+<circle cx="670" cy="22" r="4" fill="#F5C84C"/>
+>>>>>>> 80f1fb204d302b3bbfb2398c2859a5524db3aa45
 </svg>
