@@ -1,4 +1,4 @@
-<div align="center">
+﻿<div align="center">
 
 <a href="https://github.com/amitnaidu6103"><img src="https://raw.githubusercontent.com/amitnaidu6103/amitnaidu6103/main/assets/hero.svg" width="100%" alt="Amitkumar Naidu - Cloud and DevOps Engineer"/></a>
 
@@ -41,14 +41,14 @@ Previously worked as a **DevOps Engineer at Wemurz Services LLP**, contributing 
 
 <table>
 <tr>
-<td width="50%" valign="top" align="center"><a href="https://github.com/amitnaidu6103/aws-ecs-fargate-cicd-pipeline"><img src="https://raw.githubusercontent.com/amitnaidu6103/amitnaidu6103/main/assets/project-cards/Container delivery pipeline using GitHub Actions, AWS services and infrastructure as code." width="100%" alt="AWS ECS FARGATE CI/CD project card"/></a></td>
-<td width="50%" valign="top" align="center"><a href="https://github.com/amitnaidu6103/Scalable-web-application-aws"><img src="https://raw.githubusercontent.com/amitnaidu6103/amitnaidu6103/main/assets/project-cards/Scalable web application architecture with load balancing, compute, storage and monitoring." width="100%" alt="SCALABLE WEB APP ON AWS project card"/></a></td>
+<td width="50%" valign="top" align="center"><a href="https://github.com/amitnaidu6103/aws-ecs-fargate-cicd-pipeline"><img src="https://raw.githubusercontent.com/amitnaidu6103/amitnaidu6103/main/assets/project-cards/aws-ecs-fargate-cicd-pipeline.svg" width="100%" alt="AWS ECS FARGATE CI/CD project card"/></a></td>
+<td width="50%" valign="top" align="center"><a href="https://github.com/amitnaidu6103/Scalable-web-application-aws"><img src="https://raw.githubusercontent.com/amitnaidu6103/amitnaidu6103/main/assets/project-cards/Scalable-web-application-aws.svg" width="100%" alt="SCALABLE WEB APP ON AWS project card"/></a></td>
 </tr><tr>
-<td width="50%" valign="top" align="center"><a href="https://github.com/amitnaidu6103/aws-event-announcement-system"><img src="https://raw.githubusercontent.com/amitnaidu6103/amitnaidu6103/main/assets/project-cards/Serverless event announcement workflow using managed AWS services." width="100%" alt="EVENT ANNOUNCEMENT SYSTEM project card"/></a></td>
-<td width="50%" valign="top" align="center"><a href="https://github.com/amitnaidu6103/aws-file-management-conversion"><img src="https://raw.githubusercontent.com/amitnaidu6103/amitnaidu6103/main/assets/project-cards/Event-driven DOCX-to-PDF workflow with storage, queue processing and downloadable output." width="100%" alt="FILE MANAGEMENT &amp; CONVERSION project card"/></a></td>
+<td width="50%" valign="top" align="center"><a href="https://github.com/amitnaidu6103/aws-event-announcement-system"><img src="https://raw.githubusercontent.com/amitnaidu6103/amitnaidu6103/main/assets/project-cards/aws-event-announcement-system.svg" width="100%" alt="EVENT ANNOUNCEMENT SYSTEM project card"/></a></td>
+<td width="50%" valign="top" align="center"><a href="https://github.com/amitnaidu6103/aws-file-management-conversion"><img src="https://raw.githubusercontent.com/amitnaidu6103/amitnaidu6103/main/assets/project-cards/aws-file-management-conversion.svg" width="100%" alt="FILE MANAGEMENT &amp; CONVERSION project card"/></a></td>
 </tr><tr>
-<td width="50%" valign="top" align="center"><a href="https://github.com/amitnaidu6103/aws-lambda-ec2-automation"><img src="https://raw.githubusercontent.com/amitnaidu6103/amitnaidu6103/main/assets/project-cards/Scheduled EC2 instance automation using event triggers, Python and notifications." width="100%" alt="EC2 START / STOP AUTOMATION project card"/></a></td>
-<td width="50%" valign="top" align="center"><a href="https://github.com/amitnaidu6103/Automating-Fullstack-Deployment-Jenkins-and-AWS"><img src="https://raw.githubusercontent.com/amitnaidu6103/amitnaidu6103/main/assets/project-cards/Full-stack delivery workflow with Jenkins, containers, Terraform and AWS." width="100%" alt="FULL-STACK DEPLOYMENT project card"/></a></td>
+<td width="50%" valign="top" align="center"><a href="https://github.com/amitnaidu6103/aws-lambda-ec2-automation"><img src="https://raw.githubusercontent.com/amitnaidu6103/amitnaidu6103/main/assets/project-cards/aws-lambda-ec2-automation.svg" width="100%" alt="EC2 START / STOP AUTOMATION project card"/></a></td>
+<td width="50%" valign="top" align="center"><a href="https://github.com/amitnaidu6103/Automating-Fullstack-Deployment-Jenkins-and-AWS"><img src="https://raw.githubusercontent.com/amitnaidu6103/amitnaidu6103/main/assets/project-cards/Automating-Fullstack-Deployment-Jenkins-and-AWS.svg" width="100%" alt="FULL-STACK DEPLOYMENT project card"/></a></td>
 </tr>
 </table>
 
@@ -172,3 +172,4 @@ Previously worked as a **DevOps Engineer at Wemurz Services LLP**, contributing 
 *Building steadily. Automating thoughtfully. Learning in public.*
 
 </div>
+

@@ -1,26 +1,22 @@
-<<<<<<< HEAD
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="220" viewBox="0 0 720 220">
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#030609"/><stop offset=".62" stop-color="#091722"/><stop offset="1" stop-color="#10445B"/></linearGradient><linearGradient id="edge"><stop stop-color="#247AA8"/><stop offset="1" stop-color="#55B9E8"/></linearGradient></defs>
-<rect x="2" y="2" width="716" height="216" rx="19" fill="url(#bg)" stroke="#329BC6" stroke-width="2.5"/>
-<circle cx="630" cy="42" r="76" fill="none" stroke="#55B9E8" stroke-opacity=".17" stroke-width="2"/><circle cx="630" cy="42" r="52" fill="none" stroke="#55B9E8" stroke-opacity=".25" stroke-width="2"/>
-<path d="M0 190 Q170 148 350 188 T720 166" fill="none" stroke="#55B9E8" stroke-opacity=".17" stroke-width="2"/>
-<rect x="30" y="24" width="43" height="24" rx="7" fill="#123B52" stroke="#55B9E8"/><text x="51.5" y="41" text-anchor="middle" fill="#F5C84C" font-family="Arial" font-size="12" font-weight="700">06</text>
-<text x="32" y="91" fill="#F5F8FA" font-family="Arial,Helvetica,sans-serif" font-size="22" font-weight="700">FULL-STACK DEPLOYMENT</text>
-<text x="32" y="121" fill="#75C8EA" font-family="Arial,Helvetica,sans-serif" font-size="13" font-weight="600">Jenkins • React • Node.js • Docker • ECS</text>
-<text x="32" y="157" fill="#B8C9D4" font-family="Arial,Helvetica,sans-serif" font-size="13">Full-stack delivery workflow using Jenkins, containers, Terraform</text><text x="32" y="178" fill="#B8C9D4" font-family="Arial,Helvetica,sans-serif" font-size="13">and AWS services.</text>
-<rect x="613" y="153" width="72" height="35" rx="10" fill="#123B52" stroke="#55B9E8" stroke-width="1.5"/><text x="649" y="176" text-anchor="middle" fill="#F5C84C" font-family="Arial" font-size="14" font-weight="700">CI/CD</text>
-<circle cx="681" cy="25" r="5" fill="#F5C84C"/>
-=======
-<svg xmlns="http://www.w3.org/2000/svg" width="700" height="190" viewBox="0 0 700 190">
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#05080D"/><stop offset=".66" stop-color="#0B1722"/><stop offset="1" stop-color="#123D55"/></linearGradient><linearGradient id="edge"><stop stop-color="#247AA8"/><stop offset="1" stop-color="#55B9E8"/></linearGradient></defs>
-<rect x="2" y="2" width="696" height="186" rx="18" fill="url(#bg)" stroke="#318DB8" stroke-width="2"/>
-<circle cx="615" cy="38" r="68" fill="none" stroke="#55B9E8" stroke-opacity=".16" stroke-width="2"/><circle cx="615" cy="38" r="45" fill="none" stroke="#55B9E8" stroke-opacity=".22" stroke-width="2"/>
-<path d="M0 165 Q180 130 350 166 T700 150" fill="none" stroke="#55B9E8" stroke-opacity=".14" stroke-width="2"/>
-<rect x="28" y="22" width="40" height="22" rx="6" fill="#123B52" stroke="#55B9E8"/><text x="48" y="37" text-anchor="middle" fill="#F5C84C" font-family="Arial" font-size="11" font-weight="700">06</text>
-<text x="30" y="80" fill="#F4F8FB" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700">FULL-STACK DEPLOYMENT</text>
-<text x="30" y="106" fill="#75C8EA" font-family="Arial,Helvetica,sans-serif" font-size="12.5" font-weight="600">Jenkins • React • Node.js • Docker • ECS</text>
-<text x="30" y="145" fill="#B8C7D1" font-family="Arial,Helvetica,sans-serif" font-size="12.5">Full-stack delivery workflow with Jenkins and Terraform; local</text><text x="30" y="165" fill="#B8C7D1" font-family="Arial,Helvetica,sans-serif" font-size="12.5">Compose validation documented.</text>
-<rect x="600" y="132" width="66" height="32" rx="9" fill="#123B52" stroke="#55B9E8"/><text x="633" y="153" text-anchor="middle" fill="#F5C84C" font-family="Arial" font-size="13" font-weight="700">CI/CD</text>
-<circle cx="670" cy="22" r="4" fill="#F5C84C"/>
->>>>>>> 80f1fb204d302b3bbfb2398c2859a5524db3aa45
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="230" viewBox="0 0 720 230">
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#030405"/><stop offset=".72" stop-color="#090B10"/><stop offset="1" stop-color="#12151C"/></linearGradient>
+ <linearGradient id="blue"><stop stop-color="#123A70"/><stop offset="1" stop-color="#2876B8"/></linearGradient>
+ <linearGradient id="coral"><stop stop-color="#D95F59"/><stop offset="1" stop-color="#F28A78"/></linearGradient>
+ <filter id="glow"><feGaussianBlur stdDeviation="9"/></filter>
+</defs>
+<rect x="2" y="2" width="716" height="226" rx="22" fill="url(#bg)" stroke="#24588D" stroke-width="3"/>
+<path d="M22 3 H698" stroke="url(#coral)" stroke-width="3" stroke-linecap="round"/>
+<circle cx="620" cy="48" r="88" fill="#17477B" opacity=".23" filter="url(#glow)"/>
+<circle cx="620" cy="48" r="67" fill="none" stroke="#347FC0" stroke-opacity=".58" stroke-width="2"/>
+<circle cx="620" cy="48" r="48" fill="none" stroke="#E9786C" stroke-opacity=".55" stroke-dasharray="4 8"/>
+<path d="M0 192 Q180 150 350 190 T720 170" fill="none" stroke="#347FC0" stroke-opacity=".2" stroke-width="2"/>
+<rect x="30" y="24" width="48" height="26" rx="8" fill="#102B4A" stroke="#347FC0" stroke-width="1.5"/>
+<text x="54" y="42" text-anchor="middle" fill="#F2C94C" font-family="Arial,sans-serif" font-size="12" font-weight="700">06</text>
+<text x="32" y="94" fill="#F5F6F8" font-family="Arial,sans-serif" font-size="22" font-weight="700">FULL-STACK DEPLOYMENT</text>
+<text x="32" y="126" fill="#E9786C" font-family="Arial,sans-serif" font-size="13" font-weight="600">Jenkins • React • Node.js • Docker • ECS</text>
+<text x="32" y="164" fill="#C8CDD5" font-family="Arial,sans-serif" font-size="13">Full-stack delivery workflow with Jenkins, containers, Terraform and AWS.</text>
+<rect x="604" y="165" width="82" height="34" rx="10" fill="#102B4A" stroke="#347FC0" stroke-width="1.5"/>
+<text x="645" y="187" text-anchor="middle" fill="#F2C94C" font-family="Arial,sans-serif" font-size="13" font-weight="700">CI/CD</text>
+<circle cx="686" cy="25" r="5" fill="#F2C94C"/>
 </svg>
